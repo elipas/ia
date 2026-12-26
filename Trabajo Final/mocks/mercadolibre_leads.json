@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "id": 2678328,
+      "name": "Juan Prueba",
+      "email": "",
+      "phone": "+5491198765432",
+      "item_id": "MLA1430828018",
+      "leads": [
+        {
+          "uuid": "6b4aebf8-5570-47b8-9224-c1c177621575",
+          "channel": "question",
+          "item_id": "MLA1430828018",
+          "has_credit_line": true,
+          "created_at": "2026-12-09T22:17:02Z",
+          "external_id": "12776297658",
+          "status": "active"
+        }
+      ]
+    }
+  ],
+  "paging": {
+    "total": 1,
+    "offset": 0,
+    "limit": 50
+  }
+}
