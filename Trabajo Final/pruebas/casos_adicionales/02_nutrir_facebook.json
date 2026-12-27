@@ -1,0 +1,9 @@
+{
+  "origen": "FACEBOOK",
+  "full_name": "Martín Ruiz",
+  "email": "martin.ruiz@example.com",
+  "phone_number": "+54 9 351 555-9876",
+  "city": "Córdoba",
+  "mensaje": "Solo estoy mirando, quizás el año que viene.",
+  "consentimiento": true
+}
